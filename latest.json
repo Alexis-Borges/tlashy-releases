@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "sha256": "77405e0d04d57a68957dc2b81772a427e7f1f550f8dc2fbbe766377b26b5558f",
-  "size": 27409894,
-  "notes": "- L'épingle de la barre des tâches et le lancement avec Windows ouvrent bien la version installée"
+  "version": "1.1.0",
+  "sha256": "8895c67a385873b47b2e9910135894ff8b09d888cf31dd4b9113706cc44bfdbd",
+  "size": 27463129,
+  "notes": "Branche ton propre tracker, connexion en un clic pour le ratio, port de repli, rapport en cas de souci."
 }
