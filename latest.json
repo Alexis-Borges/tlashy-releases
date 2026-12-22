@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "sha256": "c38aa043fa235b3cbd553ed9910c947f36c5d042cd1d8c56b7cdb5229eb3acab",
-  "size": 27419393,
-  "notes": "- Tout s'arrête quand la fenêtre est fermée de force\n- Les fichiers terminés ne bloquent plus les autres programmes\n- Mises à jour automatiques"
+  "version": "1.0.2",
+  "sha256": "77405e0d04d57a68957dc2b81772a427e7f1f550f8dc2fbbe766377b26b5558f",
+  "size": 27409894,
+  "notes": "- L'épingle de la barre des tâches et le lancement avec Windows ouvrent bien la version installée"
 }
