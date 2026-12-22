@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "sha256": "8895c67a385873b47b2e9910135894ff8b09d888cf31dd4b9113706cc44bfdbd",
-  "size": 27463129,
-  "notes": "Branche ton propre tracker, connexion en un clic pour le ratio, port de repli, rapport en cas de souci."
+  "version": "1.1.1",
+  "sha256": "b411c2c4839002b30e28495e6c496798d849e21fc8d7c151a8eabf8da47ba250",
+  "size": 27458218,
+  "notes": "Branche ton propre tracker, connexion en un clic pour le ratio, port de repli, mises à jour même si la fenêtre reste ouverte."
 }
