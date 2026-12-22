@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "sha256": "b411c2c4839002b30e28495e6c496798d849e21fc8d7c151a8eabf8da47ba250",
-  "size": 27458218,
-  "notes": "Branche ton propre tracker, connexion en un clic pour le ratio, port de repli, mises à jour même si la fenêtre reste ouverte."
+  "version": "1.1.2",
+  "sha256": "f3a8ee4f5a784e7a99f5c071263ffcce71061b32ef599aea1ca02c2c65a6e4fc",
+  "size": 27460231,
+  "notes": "À voir conseille le meilleur rapport qualité/poids. Branche ton propre tracker, connexion en un clic pour le ratio."
 }
