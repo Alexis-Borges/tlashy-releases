@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "sha256": "242e6b0268f73f99efc94db9db1ddf493560ed2a940c436c0dafc2e007f14ca1",
-  "size": 27463211,
-  "notes": "Tes notes Letterboxd s'affichent sur tes films."
+  "version": "1.1.6",
+  "sha256": "3e8cb9c90ce428d7bc147074e5ed59ade23d4cd3c2e6aa18917363aac9ae44fd",
+  "size": 27468411,
+  "notes": "À voir : les films conseillés d'abord, tri par durée ou genre, et un tirage au sort."
 }
