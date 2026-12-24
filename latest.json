@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "sha256": "35c3c7265a6404dd69e277f08abc78ed82793149a7124eda3834bfc6d918762d",
-  "size": 27462830,
-  "notes": "Noter un film redevient une petite étoile discrète."
+  "version": "1.1.5",
+  "sha256": "242e6b0268f73f99efc94db9db1ddf493560ed2a940c436c0dafc2e007f14ca1",
+  "size": 27463211,
+  "notes": "Tes notes Letterboxd s'affichent sur tes films."
 }
