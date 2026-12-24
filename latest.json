@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
-  "sha256": "525c4e44ad40c9bef75e73b974f9f32375005fee88113cda9c0b252a8ebb46ea",
-  "size": 27471926,
-  "notes": "Séries : indique les saisons déjà vues, Tlashy reprend à la suivante et propose la meilleure édition."
+  "version": "1.2.0",
+  "sha256": "6512cf421a27b91ee9e2947a6f0c90664ad7dbb6f136d6efa975169be1349976",
+  "size": 27600059,
+  "notes": "Nouveau front : affiches partout, téléchargement visible depuis tous les écrans, panier de films, suppression annulable, recherche Ctrl + K"
 }
