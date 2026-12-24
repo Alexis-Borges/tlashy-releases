@@ -1,6 +1,6 @@
 {
-  "version": "1.1.3",
-  "sha256": "17757010d4df10d4f672f01b0f31756362e972e6b6819648ebd2583c3f2c0bec",
-  "size": 27458552,
-  "notes": "Note tes films sur Letterboxd sans quitter Tlashy. Ta watchlist se met à jour en quelques minutes."
+  "version": "1.1.4",
+  "sha256": "35c3c7265a6404dd69e277f08abc78ed82793149a7124eda3834bfc6d918762d",
+  "size": 27462830,
+  "notes": "Noter un film redevient une petite étoile discrète."
 }
