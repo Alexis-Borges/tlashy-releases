@@ -1,6 +1,6 @@
 {
-  "version": "1.3.5",
-  "sha256": "d05b2ba2b7f10b89c05d1ffe7e32c13fb0550b5f32f0e7fcb40d9025f01bb212",
-  "size": 27627267,
-  "notes": "Les nouvelles s'effacent : une par une, ou toutes d'un coup."
+  "version": "1.3.6",
+  "sha256": "ffed58e2b48e74d163310c3967791cd39f5591de24bd6457bd5a1ca7ae3fe0a9",
+  "size": 27628550,
+  "notes": "Nouveaux messages : une pastille qui s'ouvre en carte, avec l'image du film."
 }
