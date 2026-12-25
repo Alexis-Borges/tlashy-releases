@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "sha256": "6682e4412a800fc3b557ce7d68e3d2e99e8d2174ef1dc63ff36b9ed78de3265e",
-  "size": 27624775,
-  "notes": "Éditions que tu ne veux jamais voir (720p, SD, VF québécoise…), fiche avec une édition conseillée par qualité, recherche refaite, messages avec affiche. L'îlot des téléchargements ne bouge plus."
+  "version": "1.3.2",
+  "sha256": "0cdc2cf06ccd9c71627d504c1cccc6446554c8f136fd1532598aee3d8d2441e3",
+  "size": 27630538,
+  "notes": "Fenêtre à la bonne taille (1440x900), réception et envoi en direct dans la barre du haut, fiches et paramètres qui tiennent à toutes les tailles, page plus large en plein écran."
 }
