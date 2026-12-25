@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "sha256": "6a94d81f4c2c06cc216951bb5cdc1214f20058f2585aa833e7fcfc2835d6926e",
-  "size": 27596577,
-  "notes": "Suivi de série en un clic, suppressions annulables, reprise à l'épisode en cours, aperçu refait, plus de flou. Corrigé : deux ajouts en même temps qui se mélangeaient."
+  "version": "1.2.2",
+  "sha256": "dcbc44a40c28c1e7bbf9a696667ab9184b21dba09a27e75b001bb05a82d68e74",
+  "size": 27605614,
+  "notes": "Les torrents privés ne gardent plus aucun tracker public d'une ancienne version."
 }
