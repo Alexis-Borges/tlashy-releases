@@ -1,6 +1,6 @@
 {
-  "version": "1.3.4",
-  "sha256": "3f1124574fcef16c42f97d03c50ceafb8a83f996fec9384c4b18603f95ac3b90",
-  "size": 27630265,
-  "notes": "Les fiches des films et des séries s'ouvrent au centre de la fenêtre."
+  "version": "1.3.5",
+  "sha256": "d05b2ba2b7f10b89c05d1ffe7e32c13fb0550b5f32f0e7fcb40d9025f01bb212",
+  "size": 27627267,
+  "notes": "Les nouvelles s'effacent : une par une, ou toutes d'un coup."
 }
