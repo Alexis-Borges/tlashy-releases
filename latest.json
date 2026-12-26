@@ -1,6 +1,6 @@
 {
-  "version": "1.3.7",
-  "sha256": "d6015da9783220acf4c0d5a4a26b47dd2209284e77dbb6f9455eda01bd7a6fd7",
-  "size": 27619510,
-  "notes": "Les nouvelles arrivent en cartes empilées sous la cloche, avec Regarder ou Voir. Messages plus simples, avec une barre de temps."
+  "version": "1.3.8",
+  "sha256": "6f5acea008f2409df5c92ab96429360bc3917c9b6fc1fdf9256cd4ba5b9a3094",
+  "size": 27631489,
+  "notes": "Les cartes de nouvelles attendent que tu sois devant l'appli. Les messages passent en bas à droite."
 }
