@@ -1,6 +1,6 @@
 {
-  "version": "1.3.9",
-  "sha256": "7740e4f2e78c6507c11b0a2583aa2c49860d30e0570e0a8dcb8008fc81e6b32b",
-  "size": 27623508,
-  "notes": "Plus de cartes qui s'ouvrent sous la cloche, les nouvelles restent dedans."
+  "version": "1.3.10",
+  "sha256": "a0d28c248ad44f0e514e024a47f0d77990b0ff0b78c7ab93af6bec70f9ff144c",
+  "size": 27624368,
+  "notes": "Séries : passe un épisode en premier, ou lis-le pendant qu'il arrive. Sources, tracker et infos dans un seul onglet Détails."
 }
