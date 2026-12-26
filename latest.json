@@ -1,6 +1,6 @@
 {
-  "version": "1.3.8",
-  "sha256": "6f5acea008f2409df5c92ab96429360bc3917c9b6fc1fdf9256cd4ba5b9a3094",
-  "size": 27631489,
-  "notes": "Les cartes de nouvelles attendent que tu sois devant l'appli. Les messages passent en bas à droite."
+  "version": "1.3.9",
+  "sha256": "7740e4f2e78c6507c11b0a2583aa2c49860d30e0570e0a8dcb8008fc81e6b32b",
+  "size": 27623508,
+  "notes": "Plus de cartes qui s'ouvrent sous la cloche, les nouvelles restent dedans."
 }
