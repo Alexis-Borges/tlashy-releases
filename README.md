@@ -48,6 +48,7 @@ Chacun met son compte : ne partage jamais ta clé ni ta passkey.
 - Lire un film ou un épisode pendant qu'il télécharge
 - Choisir les fichiers et leur priorité
 - Suivre la vitesse, les sources et ton ratio
+- Chercher des films, des séries et des jeux, avec affiches et résumés
 - Chiffrer les échanges
 - Envoyer un film ou des épisodes sur ton téléphone par le Wi-Fi, avec l'appli gratuite LocalSend
 
