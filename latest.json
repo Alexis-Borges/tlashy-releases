@@ -1,6 +1,6 @@
 {
-  "version": "1.3.13",
-  "sha256": "cbb50af5100ef85a46ca588e3ed1a446d5b6ab16204eaf3a1a7c46b582d2e6a2",
-  "size": 27635380,
-  "notes": "Un guide pas à pas pour brancher ton tracker, avec Prowlarr et Jackett. Colle le lien, Tlashy trouve l'adresse et la clé, et te dit quoi corriger quand ça ne marche pas."
+  "version": "1.3.14",
+  "sha256": "f14081d2fb8ac4362ec349357f9e1bf85b7b6e5265cd9b9d99124cbcf095b43c",
+  "size": 27644429,
+  "notes": "Recherche refaite : les films et séries s'affichent dès que tu tapes, en français, en anglais ou avec une faute. Les sagas sont rangées dans l'ordre. Quand le tracker demande une pause, la recherche repart toute seule. Le fond ne défile plus derrière les fenêtres."
 }
