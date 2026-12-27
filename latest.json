@@ -1,6 +1,6 @@
 {
-  "version": "1.3.17",
-  "sha256": "41977af35d661f4da982498d814bce874009329d7087a473235ca0656117eb73",
-  "size": 27644800,
-  "notes": "Nouvel onglet Découvrir : films, séries et animés par catégorie, conseillés selon tes goûts."
+  "version": "1.3.18",
+  "sha256": "f7da303e4b2df7f796e341b350ad2bb3d4f9d07e47a878a825543a85e2341923",
+  "size": 27648624,
+  "notes": "Les jeux ajoutés par magnet ou .torrent ont aussi leur affiche et leur fiche dans la bibliothèque."
 }
