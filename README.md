@@ -32,6 +32,7 @@ Chacun met son compte : ne partage jamais ta clé ni ta passkey.
 - Choisir les fichiers et leur priorité
 - Suivre la vitesse, les sources et ton ratio
 - Chiffrer les échanges
+- Envoyer un film ou des épisodes sur ton téléphone par le Wi-Fi, avec l'appli gratuite LocalSend
 
 ![Séries suivies](images/series.jpg)
 
