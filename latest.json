@@ -1,6 +1,6 @@
 {
-  "version": "1.3.12",
-  "sha256": "c00c66231a562f3d3f8bf691affac035969d7de83978554a8ba81eb07258e1b5",
-  "size": 27634935,
-  "notes": "Envoie un film ou des épisodes sur ton téléphone par le Wi-Fi, avec l'appli LocalSend."
+  "version": "1.3.13",
+  "sha256": "cbb50af5100ef85a46ca588e3ed1a446d5b6ab16204eaf3a1a7c46b582d2e6a2",
+  "size": 27635380,
+  "notes": "Un guide pas à pas pour brancher ton tracker, avec Prowlarr et Jackett. Colle le lien, Tlashy trouve l'adresse et la clé, et te dit quoi corriger quand ça ne marche pas."
 }

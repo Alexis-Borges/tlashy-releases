@@ -20,7 +20,24 @@ S'il manque un composant de Windows (WebView2, sur certains Windows 10), Tlashy 
 
 ## Brancher ta recherche
 
-Tlashy est livré sans aucune source. Les magnets et les `.torrent` marchent tout de suite. Pour chercher depuis l'appli et suivre tes séries, va dans Paramètres, Tracker privé, « Brancher », et mets l'adresse Torznab et la clé API de ton propre indexeur (ton tracker, Prowlarr ou Jackett).
+Tlashy est livré sans aucune source. Les magnets et les `.torrent` marchent tout de suite. Pour chercher depuis l'appli et suivre tes séries, il faut brancher ton propre tracker, une seule fois. Clique sur « Brancher un tracker » sur l'accueil : l'appli te guide.
+
+![Le guide](images/tracker.jpg)
+
+Il te faut deux choses, une **adresse Torznab** et une **clé API** :
+
+| Tu as | Où les trouver |
+|---|---|
+| Un compte sur un tracker | Sur le site, dans ton profil ou tes paramètres : cherche « API », « Torznab » ou « RSS » |
+| Prowlarr | Indexers, clic droit sur l'icône RSS de ton tracker, « Copier l'adresse du lien ». La clé est dedans |
+| Jackett | « Copy Torznab Feed » sur la ligne du tracker, et la clé en haut à droite |
+
+Si ça ne marche pas :
+
+- **Le tracker refuse cette clé** : recopie-la en entier. Ce n'est ni ton mot de passe, ni ta passkey.
+- **Ce n'est pas l'adresse Torznab** : cherche « Torznab » dans l'aide de ton tracker. Tous ne la proposent pas.
+- **Rien ne répond** : ouvre l'adresse dans ton navigateur. Prowlarr et Jackett doivent être lancés.
+- **Pas l'empreinte de ses torrents** : passe par l'adresse du tracker lui-même plutôt que par Prowlarr ou Jackett.
 
 Chacun met son compte : ne partage jamais ta clé ni ta passkey.
 
