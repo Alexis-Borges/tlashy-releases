@@ -50,6 +50,7 @@ Chacun met son compte : ne partage jamais ta clé ni ta passkey.
 - Suivre la vitesse, les sources et ton ratio
 - Chercher des films, des séries et des jeux, avec affiches et résumés
 - Découvrir des films, des séries et des animés par catégorie
+- Garder les films et les séries à voir, noter ceux que tu as vus, et être prévenu quand un film arrive
 - Chiffrer les échanges
 - Envoyer un film ou des épisodes sur ton téléphone par le Wi-Fi, avec l'appli gratuite LocalSend
 
