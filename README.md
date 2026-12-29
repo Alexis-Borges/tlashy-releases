@@ -20,6 +20,8 @@ S'il manque un composant de Windows (WebView2, sur certains Windows 10), Tlashy 
 
 ## Brancher ta recherche
 
+Au premier lancement, une visite d'une minute te montre où tout se trouve.
+
 Tlashy est livré sans aucune source. Les magnets et les `.torrent` marchent tout de suite. Pour chercher depuis l'appli et suivre tes séries, il faut brancher ton propre tracker, une seule fois. Clique sur « Brancher un tracker » sur l'accueil : l'appli te guide.
 
 ![Le guide](images/tracker.jpg)
